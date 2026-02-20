@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ICE MEDICAL — Equipos e Instrumental Médico</title>
+  <meta name="description" content="Compra y cotiza en línea equipo e instrumental médico confiable y de última generación. Envíos nacionales y soporte técnico especializado.">
+  <link rel="canonical" href="https://icemedical.example/">
+  <meta property="og:title" content="ICE MEDICAL — Equipos e Instrumental Médico">
+  <meta property="og:description" content="Compra y cotiza en línea equipo e instrumental médico confiable y de última generación.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://icemedical.example/">
+  <meta name="robots" content="index,follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+  <!-- Analytics: replace MEASUREMENT_ID with actual GA4 ID -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Ir al contenido</a>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">ICE MEDICAL</h1>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#productos">Productos</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#testimonios">Testimonios</a>
+        <a href="#contacto" class="cta">Contáctanos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h2>Cotiza en línea equipo e instrumental médico confiable</h2>
+          <p>Compra con seguridad, envíos nacionales y soporte técnico especializado.</p>
+          <a href="#contacto" class="button primary">Solicitar cotización</a>
+        </div>
+        <div class="hero-media">
+          <picture>
+            <source srcset="images/hero.webp" type="image/webp">
+            <img src="images/hero.jpg" alt="Equipo médico" loading="lazy">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section id="productos" class="container products">
+      <h2>Productos destacados</h2>
+      <div id="product-grid" class="grid"></div>
+      <p class="center"><a href="#contacto" class="button">Ver todos / Cotizar</a></p>
+    </section>
+
+    <section id="beneficios" class="container">
+      <h2>Beneficios</h2>
+      <ul class="benefits">
+        <li>Compra 100% segura con distintos métodos de pago.</li>
+        <li>Envíos nacionales con entrega rápida.</li>
+        <li>Soporte técnico especializado en cada área clínica.</li>
+      </ul>
+    </section>
+
+    <section id="testimonios" class="container testimonials">
+      <h2>Lo que dicen nuestros clientes</h2>
+      <div class="testimonial-grid">
+        <article>
+          <img src="images/drjulian.webp" alt="Dr. Julián Ortega" loading="lazy">
+          <h3>Dr. Julián Ortega</h3>
+          <p>La atención personalizada y el soporte técnico han sido excepcionales.</p>
+        </article>
+        <article>
+          <img src="images/dracarolina.webp" alt="Dra. Carolina Méndez" loading="lazy">
+          <h3>Dra. Carolina Méndez</h3>
+          <p>En la UCIN, cada minuto es vital. Los equipos que adquirimos han demostrado un rendimiento impecable.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="container contact">
+      <h2>Contáctanos</h2>
+      <p>Completa tus datos y recibe una cotización personalizada.</p>
+      <form id="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+        <label for="name">Nombre</label>
+        <input id="name" name="name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button type="submit" class="button primary">Enviar cotización</button>
+      </form>
+      <p class="contact-phone">O escríbenos por WhatsApp: <a href="https://wa.me/527712669432?text=Hola%20quiero%20m%C3%A1s%20informaci%C3%B3n" aria-label="Abrir WhatsApp">77 1266 9432</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© ICE MEDICAL — Sucursales Oaxaca y Puebla</p>
+      <nav>
+        <a href="#">Política de privacidad</a>
+        <a href="#">Términos</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

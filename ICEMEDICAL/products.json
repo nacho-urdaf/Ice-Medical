@@ -1,0 +1,26 @@
+[
+  {
+    "id":1,
+    "title":"Juego de Profilaxis 8 Instrumentos",
+    "image_webp":"profilaxis.webp",
+    "image_jpg":"profilaxis.jpg",
+    "price":"$1,599 MXN (aprox.)",
+    "source":"Estimado de mercado local (referencia)"
+  },
+  {
+    "id":2,
+    "title":"Benefix Spinal High Flex Rod",
+    "image_webp":"spinal1.webp",
+    "image_jpg":"spinal1.jpg",
+    "price":"$18,500 MXN (aprox.)",
+    "source":"Comparativa en catálogos de implantes (estimado)"
+  },
+  {
+    "id":3,
+    "title":"Traitanfix Spinal Rod",
+    "image_webp":"spinal2.webp",
+    "image_jpg":"spinal2.jpg",
+    "price":"$16,900 MXN (aprox.)",
+    "source":"Comparativa en catálogos de implantes (estimado)"
+  }
+]
